@@ -3,12 +3,38 @@ h1 {
 }
 
 .btn {
-  background-color: rgb(178, 32, 32);
+  background-color: rgb(32, 178, 159);
   color: white;
-  padding: 15px 32px;
+  padding: 1px 32px;
   text-align: center;
   text-decoration: none;
   display: inline-block;
   font-size: 16px;
   cursor: pointer;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: auto auto;
+  background-color: rgb(255, 255, 255);
+  padding: 10px;
+}
+
+.container div {
+  display: grid;
+  grid-template-columns: auto auto;
+  background-color: rgb(255, 255, 255);
+  padding: 10px;
+}
+
+.btn2 {
+  background-color: rgb(32, 178, 159);
+  color: white;
+  padding: 1px 5px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  cursor: pointer;
+  
 }
