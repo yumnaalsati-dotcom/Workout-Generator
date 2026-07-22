@@ -1,3 +1,11 @@
+const clear = document.getElementById("clear");
+const myForm = document.getElementById("myForm");
+
+clear.addEventListener('click', () => {
+    myForm.reset();
+});
+
+
 document.getElementById("cardio").addEventListener("click", function () {
     document.getElementById("gym").style.display = "block";
     document.getElementById("home").style.display = "block";
@@ -23,3 +31,4 @@ document.getElementById("gym2").addEventListener("click", function (){
 document.getElementById("home2").addEventListener("click", function () {
     document.getElementById("workout4").textContent = "col";
 });
+
